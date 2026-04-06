@@ -1,4 +1,4 @@
-# Trabajo Práctico 1: Fork-Join - Técnicas de Programación Concurrente 
+# Trabajo Práctico: Fork-Join - Técnicas de Programación Concurrente 
 
 ## Introducción
 
@@ -40,4 +40,5 @@ Se realizaron 100 ejecuciones promedio para comparar el rendimiento según la ca
 ## Conclusiones y Mejoras Futuras
 
 La paralelización mediante Fork-Join mejora notablemente los tiempos de procesamiento en grandes volúmenes de datos, aunque presenta un trade-off en el consumo de memoria.
+
 Como mejoras, se plantea explorar estructuras de datos más eficientes para la etapa de reduce y algoritmos de procesamiento de líneas más óptimos.
