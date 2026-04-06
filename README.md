@@ -31,10 +31,11 @@ El programa procesa el archivo para obtener los siguientes resultados:
 
 Se realizaron 100 ejecuciones promedio para comparar el rendimiento según la cantidad de hilos utilizados:
 
-Threads| Tiempo (s) | Memoria (GB)|
-4 | 7.04 | 9.92 |
-2 | 14.74 | 10.14 |
-1 | 22.75 | 10.88 
+| Threads | Tiempo (s) | Memoria (GB) |
+| :--- | :--- | :--- |
+| 4 | 7.04 | 9.92 |
+| 2 | 14.74 | 10.14 |
+| 1 | 22.75 | 10.88 |
 
 ## Conclusiones y Mejoras Futuras
 
