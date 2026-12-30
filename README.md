@@ -11,6 +11,9 @@ Para el desarrollo se utilizó un dataset de Kaggle correspondiente al videojueg
 - Tamaño: 5.64 GB 
 - Contenido: Cartas de jugadores masculinos con atributos como ID, nombre, equipo, posición, valoración (overall), altura y peso.
 
+Descarga mediante (5,6 GB):
+[Kaggle](https://www.kaggle.com/datasets/stefanoleone992/fifa-23-complete-player-dataset?select=male_players.csv).
+
 ## Implementación y Tecnologías
 
 - Lenguaje: Rust
